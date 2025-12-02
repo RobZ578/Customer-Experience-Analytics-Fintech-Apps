@@ -45,7 +45,7 @@ bank_to_appid = dict(zip(apps['bank_name'], apps['app_id']))
 df['app_id'] = df['bank_name'].map(bank_to_appid)
 
 # -----------------------------
-# INSERT INTO reviews
+# INSERT INTO reviews 
 # -----------------------------
 review_cols = ['review_id','app_id','review_text','rating','review_date',
                'user_name','thumbs_up','reply_content','bank_code',
